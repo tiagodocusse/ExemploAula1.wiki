@@ -1,0 +1,1 @@
+O *software* desenvolvido neste projeto possui apenas um componente, que funciona tanto como *front-end* quanto *back-end*, sendo um *software* para área de trabalho a ser executado em ambiente Microsoft Windows. Para mais informações sobre as tecnologias utilizadas, consulte [Tecnologias](Tecnologias).
