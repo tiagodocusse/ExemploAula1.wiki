@@ -1,0 +1,1 @@
+O *software* desenvolvido foi escrito na linguagem C#, utilizando o .NET versão 8.0.101, sendo projetado para ser executado em plataformas Microsoft Windows. A licença desta tecnologia é a MIT, podendo ser consultada [neste endereço](https://github.com/microsoft/dotnet/blob/main/LICENSE).
